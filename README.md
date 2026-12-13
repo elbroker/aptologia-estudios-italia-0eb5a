@@ -1,9 +1,11 @@
-# Estudios de vivienda: Italia (19 estudios abiertos de Aptología)
+# Estudios de vivienda: Italia (21 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-italia-0eb5a/
 
 | Estudio | Fuente en aptologia.com |
 |---|---|
+| [Apartamentos en venta en Italia Providencia, Guadalajara (México): precio mediano $ 6.017.697, $ 71.027 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-italia-0eb5a/precio-apartamentos-venta-italia-providencia-guadalajara-mexico.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-italia-providencia-guadalajara-mexico> |
+| [Apartamentos en venta en Italia: precio mediano 250.000 €, 2.543 € por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-italia-0eb5a/precio-apartamentos-venta-italia.html) | <https://www.aptologia.com/estudios/precio-apartamentos-venta-italia> |
 | [El 91,8 % de los avisos de venta en Italia son copias de otro aviso (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-italia-0eb5a/avisos-duplicados-venta-italia.html) | <https://www.aptologia.com/estudios/avisos-duplicados-venta-italia> |
 | [Los avisos de venta en Italia que se retiran duran 1 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-italia-0eb5a/tiempo-publicado-venta-italia.html) | <https://www.aptologia.com/estudios/tiempo-publicado-venta-italia> |
 | [Rentabilidad bruta del alquiler en Italia: 6,0 % al año (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-italia-0eb5a/rentabilidad-bruta-alquiler-italia.html) | <https://www.aptologia.com/estudios/rentabilidad-bruta-alquiler-italia> |
